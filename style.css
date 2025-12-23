@@ -1,0 +1,29 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.bg-dessert {
+    background: linear-gradient(135deg, #f6408c, #b13082);
+}
+
+.hero {
+    background: linear-gradient(135deg, #ef86c9, #fca6d9);
+    color: white;
+    padding: 100px 0;
+    margin-top: 56px;
+}
+
+.dessert-card {
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-dessert {
+    background-color: #d63794;
+    color: white;
+    border-radius: 20px;
+}
+
+.btn-dessert:hover {
+    background-color: #af2c8a;
+}
